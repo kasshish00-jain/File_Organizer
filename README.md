@@ -81,6 +81,10 @@ The objective of FILEFLOW is to simplify file management and reduce the effort r
 - Enhanced duplicate management
 - Detailed file organization analytics
 
+## Internship
+
+This project was developed as part of my internship at **CodeAlpha**, providing an opportunity to apply Python programming and web development skills to a practical project.
+
 ## 👩‍💻 Author
 
 **Kasshish Jain**
